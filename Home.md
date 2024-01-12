@@ -1,6 +1,6 @@
 Welcome to the date_ical wiki! Feel free to make corrections below if you find anything that isn't accurate.
 
-EXPORTING AN ICAL FEED USING Views
+Exporting an iCal feed using Views
 ----------------------------------
 There are two plugins that export iCal feeds. You can use either one, though
 the iCal Fields plugin (described later) is a bit more versatile.
@@ -71,7 +71,7 @@ HOW TO EXPORT AN ICAL FEED USING THE iCal Fields PLUGIN
 
 
 
-IMPORTING AN ICAL FEED FROM ANOTHER SITE USING Feeds
+Importing an iCal feed from another site using Feeds
 ----------------------------------------------------
 - Install the Feeds module, which is the framework upon which Date iCal's
   import functionality is built.
@@ -121,7 +121,7 @@ unique, or your imports won't work!
 
 
 
-IMPORTANT NOTE ABOUT THE DATE FIELD TIMEZONE SETTING
+Important note about the Date field timezone setting
 ----------------------------------------------------
 Date fields have a setting called "Time zone handling" which determines how
 dates are stored in the database, and how they are displayed to users.
@@ -161,7 +161,7 @@ dates in existing event nodes which use this field.
 
 
 
-HOW TO FIX THE "not a valid timezone" ERROR
+How to fix the "not a valid timezone" error
 -------------------------------------------
 If you are seeing a warning about invalid timezones when you import an iCal
 feed, you'll need to implement hook_date_ical_import_timezone_alter() in a
@@ -187,7 +187,7 @@ needs to be done to fix your timezones, and clear your Backdrop cache.
 
 
 
-ADDITIONAL NOTES
+Additional notes
 ----------------
 Date iCal only supports exporting iCal calendars by using Views.
 To put an "Add to calendar" button on individual event nodes, try the
